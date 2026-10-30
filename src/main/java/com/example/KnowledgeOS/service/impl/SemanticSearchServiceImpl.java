@@ -23,10 +23,10 @@ public class SemanticSearchServiceImpl implements SemanticSearchService {
     private final DocumentChunkRepository documentChunkRepository;
     private final AIService aiService;
 
-    @Override
-    public List<RetrievalCandidate> search(String userQuery, double similarityThreshold, int topK) {
-        return search(userQuery, similarityThreshold, topK, null, Collections.emptySet());
-    }
+//    @Override
+//    public List<RetrievalCandidate> search(String userQuery, double similarityThreshold, int topK) {
+//        return search(userQuery, similarityThreshold, topK, null, Collections.emptySet());
+//    }
 
     @Override
     public List<RetrievalCandidate> search(String userQuery, double similarityThreshold, int topK, Long userId, Set<Long> departmentIds) {

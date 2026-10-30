@@ -18,10 +18,10 @@ public class LexicalSearchServiceImpl implements LexicalSearchService {
 
     private final DocumentChunkRepository documentChunkRepository;
 
-    @Override
-    public List<RetrievalCandidate> search(String userQuery, List<String> searchTerms, int topK) {
-        return search(userQuery, searchTerms, topK, null, Collections.emptySet());
-    }
+//    @Override
+//    public List<RetrievalCandidate> search(String userQuery, List<String> searchTerms, int topK) {
+//        return search(userQuery, searchTerms, topK, null, Collections.emptySet());
+//    }
 
     @Override
     public List<RetrievalCandidate> search(String userQuery, List<String> searchTerms, int topK, Long userId, Set<Long> departmentIds) {

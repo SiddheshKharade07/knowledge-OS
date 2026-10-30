@@ -371,6 +371,7 @@ public class ChatServiceImpl implements ChatService {
             AtomicBoolean completed = new AtomicBoolean(false);
 
             List<com.example.KnowledgeOS.service.RagPipelineService.ChatHistoryMessage> streamHistory = loadHistoryForSession(activeSessionId, userMessage.getId());
+            log.info("recent messages: {}", streamHistory);
             ragPipelineService.queryStream(context.message(), streamHistory)
                     .doOnNext(event -> handleStreamEvent(
                             emitter, event, answerBuilder, citations, completed,
@@ -633,6 +634,7 @@ public class ChatServiceImpl implements ChatService {
                 history.add(new com.example.KnowledgeOS.service.RagPipelineService.ChatHistoryMessage("ASSISTANT", content));
             }
         }
+        log.info("history: {}", history);
         return history;
     }
 

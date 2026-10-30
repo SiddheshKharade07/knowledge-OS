@@ -7,7 +7,7 @@ import java.util.Set;
 
 public interface LexicalSearchService {
 
-    List<RetrievalCandidate> search(String userQuery, List<String> searchTerms, int topK);
+//    List<RetrievalCandidate> search(String userQuery, List<String> searchTerms, int topK);
 
     List<RetrievalCandidate> search(String userQuery, List<String> searchTerms, int topK, Long userId, Set<Long> departmentIds);
 }

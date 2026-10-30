@@ -15,6 +15,10 @@ public interface RagPipelineService {
 
     Flux<RagStreamEvent> queryStream(String userQuery, List<ChatHistoryMessage> history);
 
+    RagResponse queryWithIntent(String userQuery, List<ChatHistoryMessage> history, QueryIntentClassifier.QueryIntent intent);
+
+    Flux<RagStreamEvent> queryStreamWithIntent(String userQuery, List<ChatHistoryMessage> history, QueryIntentClassifier.QueryIntent intent);
+
     record RagStreamEvent(String type, String content, Object data) {
     }
 
