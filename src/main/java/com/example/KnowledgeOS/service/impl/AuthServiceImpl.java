@@ -3,7 +3,6 @@ package com.example.KnowledgeOS.service.impl;
 import com.example.KnowledgeOS.dto.AuthResponse;
 import com.example.KnowledgeOS.dto.UserProfileResponse;
 import com.example.KnowledgeOS.dto.request.LoginRequest;
-import com.example.KnowledgeOS.dto.request.SignupRequest;
 import com.example.KnowledgeOS.entity.User;
 import com.example.KnowledgeOS.enums.UserRole;
 import com.example.KnowledgeOS.mapper.UserMapper;

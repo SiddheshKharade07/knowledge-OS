@@ -94,6 +94,3 @@ app:
   password-token:
     setup-ttl: 24h
     reset-ttl: 1h
-
-
-similarity-threshold: 0.9
