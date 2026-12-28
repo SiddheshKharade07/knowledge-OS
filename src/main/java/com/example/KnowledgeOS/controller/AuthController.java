@@ -22,4 +22,10 @@ public class AuthController {
         AuthResponse authResponse = authService.login(loginRequest);
         return ResponseEntity.ok(authResponse);
     }
+
+    @PostMapping("/signup")
+    public String signup() {
+        authService.signup();
+        return "created";
+    }
 }
